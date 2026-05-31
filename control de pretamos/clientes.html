@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gestión de Clientes</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f4f6f9;
+display:flex;
+justify-content:center;
+padding-top:30px;
+}
+
+.formulario{
+width:550px;
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+.banner{
+height:220px;
+background:url("https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200") center/cover;
+}
+
+.contenido{
+padding:30px;
+}
+
+h2{
+text-align:center;
+color:#002f6c;
+margin-bottom:20px;
+}
+
+.campo{
+display:flex;
+align-items:center;
+background:#f0f2f5;
+padding:12px;
+border-radius:30px;
+margin-bottom:15px;
+}
+
+.campo i{
+color:#002f6c;
+margin-right:10px;
+}
+
+.campo input{
+width:100%;
+border:none;
+background:none;
+outline:none;
+}
+
+button{
+width:100%;
+padding:14px;
+background:#002f6c;
+color:white;
+border:none;
+border-radius:30px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="formulario">
+
+<div class="banner"></div>
+
+<div class="contenido">
+
+<h2>REGISTRO DE CLIENTES</h2>
+
+<div class="campo">
+<i class="fa-solid fa-user"></i>
+<input type="text" placeholder="Nombre Completo">
+</div>
+
+<div class="campo">
+<i class="fa-solid fa-id-card"></i>
+<input type="text" placeholder="CI">
+</div>
+
+<div class="campo">
+<i class="fa-solid fa-phone"></i>
+<input type="text" placeholder="Teléfono">
+</div>
+
+<div class="campo">
+<i class="fa-solid fa-location-dot"></i>
+<input type="text" placeholder="Dirección">
+</div>
+
+<button>Guardar Cliente</button>
+
+</div>
+
+</div>
+
+</body>
+</html>
